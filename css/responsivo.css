@@ -1,0 +1,33 @@
+@media (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .menu{
+        text-align: center;
+        width: 100%;
+    }
+
+    .header{
+        flex-direction: column;
+    }
+
+    .hero, .hero-img{
+        flex: 100%;
+        margin: 0;
+    }
+
+    .hero h2{
+        font-size: 25px;
+    }
+
+    .cards{
+        flex-direction: column;
+    }
+
+    .card{
+        width: 100%;
+    }
+}
